@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nisa Gorden — Spesialis Gorden Minimalis & Custom Pekanbaru</title>
+  <meta name="description" content="Nisa Gorden Pekanbaru — Penjualan Gorden Siap Pasang, Custom Tempahan Kain Blackout Seri CATELEYAA & MARCO (Bidang 320cm), Rel & Aksesoris di TPS Pasar Bawah Pekanbaru." />
+
+  <!-- Google Fonts Preconnect & Optimized Loading with display=swap -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+
+  <!-- Compiled & Purged Production Tailwind CSS -->
+  <link rel="stylesheet" href="./dist/output.css" />
+</head>
+<body class="bg-linen text-stone-900 dark:bg-velvet-obsidian dark:text-stone-100 antialiased selection:bg-amber-200 selection:text-stone-900 transition-colors duration-200 overflow-x-hidden">
+
+  <!-- ================= MINIMALIST NAVBAR ================= -->
+  <header class="sticky top-0 z-50 bg-white/95 dark:bg-velvet-midnight/95 backdrop-blur-md border-b border-stone-200 dark:border-stone-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between">
+      
+      <!-- Logo & Store Name -->
+      <a href="#" class="flex items-center gap-2.5 sm:gap-3">
+        <img src="./assets/images/Logo%20Nisa%20Gorden%201.png" 
+             alt="Logo Nisa Gorden Pekanbaru" 
+             width="40" height="40" 
+             loading="eager" decoding="async" 
+             class="h-8 sm:h-10 w-auto object-contain aspect-square" />
+        <div class="flex flex-col">
+          <span class="font-heading font-bold text-lg sm:text-xl tracking-tight text-stone-900 dark:text-amber-400 leading-none">
+            NISA GORDEN
+          </span>
+          <span class="text-[9px] sm:text-[10px] tracking-wider uppercase font-semibold text-gold-dark dark:text-gold-light mt-0.5">
+            Pasar Bawah Pekanbaru
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Links (Visible on 1024px+ Desktops) -->
+      <nav class="hidden lg:flex items-center gap-5 xl:gap-8 text-xs lg:text-sm font-medium text-stone-700 dark:text-stone-300">
+        <a href="#kain-custom" class="hover:text-gold transition-colors">Katalog Kain</a>
+        <a href="#gorden-ready" class="hover:text-gold transition-colors">Gorden Ready</a>
+        <a href="#aksesoris" class="hover:text-gold transition-colors">Aksesoris</a>
+        <a href="#pemesanan" class="hover:text-gold transition-colors">Cara Pesan</a>
+        <a href="#faq" class="hover:text-gold transition-colors">FAQ</a>
+        <a href="#lokasi" class="hover:text-gold transition-colors">Lokasi Toko</a>
+      </nav>
+
+      <!-- Right Actions (Theme Switcher + Tablet/Mobile Hamburger + WA Button) -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <!-- Theme Toggle -->
+        <button id="theme-toggle" type="button" aria-label="Toggle theme" class="p-2 rounded-full text-stone-600 hover:text-stone-900 dark:text-stone-300 dark:hover:text-amber-400 transition-colors">
+          <svg class="w-5 h-5 hidden dark:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="w-5 h-5 block dark:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        </button>
+
+        <!-- WA Button -->
+        <a href="https://wa.me/6281378643555?text=Halo%20Nisa%20Gorden,%20saya%20mau%20konsultasi%20gorden%20rumah." 
+           target="_blank" rel="noopener noreferrer"
+           class="hidden sm:inline-flex items-center gap-2 px-4 sm:px-5 py-2 rounded-full btn-gold text-xs sm:text-sm shadow-md">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+          <span>Konsultasi WA</span>
+        </a>
+
+        <!-- Tablet & Mobile Hamburger Menu Button -->
+        <button id="mobile-menu-btn" type="button" aria-label="Buka Menu Navigation" class="lg:hidden p-2 rounded-lg text-stone-700 dark:text-stone-300 hover:bg-stone-100 dark:hover:bg-stone-800 transition-colors">
+          <svg id="hamburger-icon" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+          <svg id="close-icon" class="w-6 h-6 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- Tablet & Mobile Dropdown Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white dark:bg-velvet-midnight border-b border-stone-200 dark:border-stone-800 px-4 pt-3 pb-6 space-y-3 shadow-xl">
+      <a href="#kain-custom" class="mobile-nav-link block py-2.5 px-3 rounded-lg text-stone-800 dark:text-stone-200 font-semibold hover:bg-stone-100 dark:hover:bg-stone-800 transition-colors">
+        Katalog Kain Blackout
+      </a>
+      <a href="#gorden-ready" class="mobile-nav-link block py-2.5 px-3 rounded-lg text-stone-800 dark:text-stone-200 font-semibold hover:bg-stone-100 dark:hover:bg-stone-800 transition-colors">
+        Gorden Ready Stock
+      </a>
+      <a href="#aksesoris" class="mobile-nav-link block py-2.5 px-3 rounded-lg text-stone-800 dark:text-stone-200 font-semibold hover:bg-stone-100 dark:hover:bg-stone-800 transition-colors">
+        Rel & Aksesoris Gorden
+      </a>
+      <a href="#pemesanan" class="mobile-nav-link block py-2.5 px-3 rounded-lg text-stone-800 dark:text-stone-200 font-semibold hover:bg-stone-100 dark:hover:bg-stone-800 transition-colors">
+        Cara Pemesanan Simpel
+      </a>
+      <a href="#faq" class="mobile-nav-link block py-2.5 px-3 rounded-lg text-stone-800 dark:text-stone-200 font-semibold hover:bg-stone-100 dark:hover:bg-stone-800 transition-colors">
+        Pertanyaan Umum (FAQ)
+      </a>
+      <a href="#lokasi" class="mobile-nav-link block py-2.5 px-3 rounded-lg text-stone-800 dark:text-stone-200 font-semibold hover:bg-stone-100 dark:hover:bg-stone-800 transition-colors">
+        Lokasi & Kontak Toko
+      </a>
+
+      <div class="pt-3 border-t border-stone-200 dark:border-stone-800">
+        <a href="https://wa.me/6281378643555?text=Halo%20Nisa%20Gorden,%20saya%20mau%20konsultasi%20gorden%20rumah." 
+           target="_blank" rel="noopener noreferrer" 
+           class="w-full py-3 rounded-xl btn-gold text-sm flex items-center justify-center gap-2 shadow-md">
+          <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+          <span>Chat WhatsApp (0813-7864-3555)</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+
+  <!-- ================= MINIMALIST HERO SECTION ================= -->
+  <section class="py-12 sm:py-16 md:py-24 border-b border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900/50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+      
+      <!-- Text Area -->
+      <div class="lg:col-span-7 space-y-5 sm:space-y-6 text-left">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-deep/10 dark:bg-emerald-sage/15 border border-emerald-deep/20 text-emerald-deep dark:text-emerald-sage text-xs font-semibold">
+          <span class="w-2 h-2 rounded-full bg-gold"></span>
+          <span>Spesialis Gorden Pekanbaru Sejak 2005 (20+ Tahun Pengalaman)</span>
+        </div>
+
+        <h1 class="font-heading font-extrabold text-3xl sm:text-4xl lg:text-5xl text-stone-900 dark:text-stone-50 leading-tight">
+          Gorden Minimalis & Tempahan Presisi untuk Hunian Anda
+        </h1>
+
+        <p class="text-stone-600 dark:text-stone-300 text-sm sm:text-base lg:text-lg leading-relaxed max-w-xl">
+          Pilihan kain blackout import berkualitas tinggi dengan <strong>Lebar Bidang 320cm</strong> (sangat hemat pemakaian kain). Siap survey dan ukur gratis langsung ke rumah Anda di Pekanbaru & Riau.
+        </p>
+
+        <!-- Warm Luxury CTA Buttons -->
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-1">
+          <a href="https://wa.me/6281378643555?text=Halo%20Nisa%20Gorden,%20saya%20mau%20konsultasi%20dan%20tanya%20harga%20gorden." 
+             target="_blank" rel="noopener noreferrer"
+             class="px-6 py-3.5 rounded-xl btn-gold text-sm flex items-center justify-center gap-2 shadow-lg">
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+            <span>Konsultasi WA Sekarang</span>
+          </a>
+
+          <a href="#kain-custom" 
+             class="px-6 py-3.5 rounded-xl btn-gold-outline text-sm flex items-center justify-center gap-2">
+            <span>Lihat Katalog Kain</span>
+            <svg class="w-4 h-4 text-gold-dark dark:text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+          </a>
+        </div>
+
+        <!-- 3 Big Stat Numbers (Credibility Metrics) -->
+        <div class="grid grid-cols-3 gap-3 pt-6 border-t border-stone-200 dark:border-stone-800 text-left">
+          <div>
+            <span class="font-heading font-extrabold text-2xl sm:text-3xl text-gold-dark dark:text-gold-light block">20+ Tahun</span>
+            <span class="text-[11px] sm:text-xs font-medium text-stone-600 dark:text-stone-400">Pengalaman Industri</span>
+          </div>
+          <div>
+            <span class="font-heading font-extrabold text-2xl sm:text-3xl text-gold-dark dark:text-gold-light block">1.000+</span>
+            <span class="text-[11px] sm:text-xs font-medium text-stone-600 dark:text-stone-400">Pemasangan Rapi</span>
+          </div>
+          <div>
+            <span class="font-heading font-extrabold text-2xl sm:text-3xl text-gold-dark dark:text-gold-light block">100%</span>
+            <span class="text-[11px] sm:text-xs font-medium text-stone-600 dark:text-stone-400">Bahan Terpercaya</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Minimal Image Card (Eager Loading & High Priority for Hero) -->
+      <div class="lg:col-span-5">
+        <div class="rounded-2xl overflow-hidden shadow-lg border border-stone-200 dark:border-stone-800 bg-stone-100 dark:bg-stone-900 aspect-[4/3]">
+          <img src="./assets/images/hero_luxury_curtains.jpg" 
+               alt="Showroom Nisa Gorden Pekanbaru" 
+               width="600" height="450" 
+               loading="eager" fetchpriority="high" decoding="async" 
+               class="w-full h-64 sm:h-80 lg:h-96 object-cover aspect-[4/3]" />
+          <div class="p-4 bg-white dark:bg-velvet-midnight flex items-center justify-between">
+            <div class="flex items-center gap-3">
+              <img src="./assets/images/Logo%20Nisa%20Gorden%201.png" alt="Logo" width="32" height="32" loading="eager" decoding="async" class="h-8 w-auto object-contain aspect-square" />
+              <div>
+                <p class="font-bold text-xs text-stone-900 dark:text-stone-100">Nisa Gorden Pekanbaru</p>
+                <p class="text-[11px] text-stone-500">TPS Pasar Bawah</p>
+              </div>
+            </div>
+            <a href="https://wa.me/6281378643555" target="_blank" class="text-xs font-bold text-gold-dark dark:text-gold hover:underline">
+              Chat WA &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ================= SECTION 1: KATALOG KAIN CUSTOM (SERI CATELEYAA & MARCO) ================= -->
+  <section id="kain-custom" class="py-12 sm:py-16 md:py-24">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-12 sm:space-y-16">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto space-y-2">
+        <h2 class="font-heading font-bold text-2xl sm:text-3xl text-stone-900 dark:text-stone-100">
+          Katalog Kain Blackout Custom
+        </h2>
+        <p class="text-stone-600 dark:text-stone-400 text-xs sm:text-sm">
+          Pilih warna favorit Anda. Klik sampel swatch warna di bawah untuk melihat detail foto asli dan langsung order via WhatsApp.
+        </p>
+      </div>
+
+
+      <!-- SERI CATELEYAA (225k/m - Bidang 320cm) -->
+      <div class="bg-white dark:bg-velvet-midnight rounded-2xl border border-stone-200 dark:border-stone-800 p-4 sm:p-6 lg:p-8 shadow-sm grid lg:grid-cols-12 gap-6 sm:gap-8 items-center">
+        
+        <!-- Left: Image & Swatch Selector -->
+        <div class="lg:col-span-6 space-y-4">
+          <div class="relative rounded-xl overflow-hidden border border-stone-200 dark:border-stone-800 h-64 sm:h-80 bg-stone-950 aspect-[4/3]">
+            <img id="cateleyaa-main-img" 
+                 src="./assets/Produk/CATELEYAA%202225k%20per%20meter,%20width%20320cm/%231.jpg" 
+                 alt="Kain Seri Cataleeya" 
+                 width="500" height="375" 
+                 loading="lazy" decoding="async" 
+                 class="w-full h-full object-cover transition-opacity duration-200 aspect-[4/3]" />
+            
+            <div class="absolute top-3 left-3 bg-stone-900/90 text-gold-light border border-gold/30 px-3 py-1 rounded-full text-[11px] font-semibold backdrop-blur">
+              Bidang Ekstra 320cm
+            </div>
+
+            <div class="absolute bottom-3 left-3 right-3 bg-stone-900/85 backdrop-blur text-white px-3 py-2 rounded-lg text-xs flex justify-between items-center border border-white/10">
+              <span id="cateleyaa-color-label" class="font-semibold text-gold-light text-[11px] sm:text-xs">Seri CATELEYAA — Tekstur Emboss</span>
+              <span class="text-[10px] text-stone-400 hidden sm:inline">Klik warna di bawah</span>
+            </div>
+          </div>
+
+          <!-- Color Swatch Buttons -->
+          <div>
+            <span class="text-xs font-semibold text-stone-500 block mb-2">Pilih Swatch Warna (Foto Asli):</span>
+            <div class="grid grid-cols-5 sm:grid-cols-9 gap-1.5 sm:gap-2">
+              
+              <button data-swatch-target="true" 
+                      data-swatch-series="cateleyaa" 
+                      data-swatch-img="./assets/Produk/CATELEYAA%202225k%20per%20meter,%20width%20320cm/1.%20Abu-abu%20tua.jpg" 
+                      data-swatch-name="Abu-abu tua"
+                      data-swatch-price="Rp 225.000/m - Bidang 320cm"
+                      class="border-2 border-gold rounded-lg overflow-hidden h-11 sm:h-12 hover:scale-105 transition-transform cursor-pointer aspect-square" title="Abu-abu tua">
+                <img src="./assets/Produk/CATELEYAA%202225k%20per%20meter,%20width%20320cm/1.%20Abu-abu%20tua.jpg" alt="Abu tua" width="60" height="60" loading="lazy" decoding="async" class="w-full h-full object-cover pointer-events-none aspect-square" />
+              </button>
+
+              <button data-swatch-target="true" 
+                      data-swatch-series="cateleyaa" 
+                      data-swatch-img="./assets/Produk/CATELEYAA%202225k%20per%20meter,%20width%20320cm/2.%20Super%20abu-abu%20tua.jpg" 
+                      data-swatch-name="Super abu-abu tua"
+                      data-swatch-price="Rp 225.000/m - Bidang 320cm"
+                      class="border border-stone-300 dark:border-stone-700 rounded-lg overflow-hidden h-11 sm:h-12 hover:scale-105 transition-transform cursor-pointer aspect-square" title="Super abu-abu tua">
+                <img src="./assets/Produk/CATELEYAA%202225k%20per%20meter,%20width%20320cm/2.%20Super%20abu-abu%20tua.jpg" alt="Super abu" width="60" height="60" loading="lazy" decoding="async" class="w-full h-full object-cover pointer-events-none aspect-square" />
+              </button>
+
+              <button data-swatch-target="true" 
+                      data-swatch-series="cateleyaa" 
+                      data-swatch-img="./assets/Produk/CATELEYAA%202225k%20per%20meter,%20width%20320cm/3.%20Gray.jpg" 
+                      data-swatch-name="Gray"
+                      data-swatch-price="Rp 225.000/m - Bidang 320cm"
+                      class="border border-stone-300 dark:border-stone-700 rounded-lg overflow-hidden h-11 sm:h-12 hover:scale-105 transition-transform cursor-pointer aspect-square" title="Gray">
+                <img src="./assets/Produk/CATELEYAA%202225k%20per%20meter,%20width%20320cm/3.%20Gray.jpg" alt="Gray" width="60" height="60" loading="lazy" decoding="async" class="w-full h-full object-cover pointer-events-none aspect-square" />
+              </button>
+
+              <button data-swatch-target="true" 
+                      data-swatch-series="cateleyaa" 
+                      data-swatch-img="./assets/Produk/CATELEYAA%202225k%20per%20meter,%20width%20320cm/4.%20Khaki.jpg" 
+                      data-swatch-name="Khaki"
+                      data-swatch-price="Rp 225.000/m - Bidang 320cm"
+                      class="border border-stone-300 dark:border-stone-700 rounded-lg overflow-hidden h-11 sm:h-12 hover:scale-105 transition-transform cursor-pointer aspect-square" title="Khaki">
+                <img src="./assets/Produk/CATELEYAA%202225k%20per%20meter,%20width%20320cm/4.%20Khaki.jpg" alt="Khaki" width="60" height="60" loading="lazy" decoding="async" class="w-full h-full object-cover pointer-events-none aspect-square" />
+              </button>
+
+              <button data-swatch-target="true" 
+                      data-swatch-series="cateleyaa" 
+                      data-swatch-img="./assets/Produk/CATELEYAA%202225k%20per%20meter,%20width%20320cm/5.%20Mocca.jpg" 
+                      data-swatch-name="Mocca"
+                      data-swatch-price="Rp 225.000/m - Bidang 320cm"
+                      class="border border-stone-300 dark:border-stone-700 rounded-lg overflow-hidden h-11 sm:h-12 hover:scale-105 transition-transform cursor-pointer aspect-square" title="Mocca">
+                <img src="./assets/Produk/CATELEYAA%202225k%20per%20meter,%20width%20320cm/5.%20Mocca.jpg" alt="Mocca" width="60" height="60" loading="lazy" decoding="async" class="w-full h-full object-cover pointer-events-none aspect-square" />
+              </button>
+
+              <button data-swatch-target="true" 
+                      data-swatch-series="cateleyaa" 
+                      data-swatch-img="./assets/Produk/CATELEYAA%202225k%20per%20meter,%20width%20320cm/6.%20Silver%20=%20Abu%20abu.jpg" 
+                      data-swatch-name="Silver"
+                      data-swatch-price="Rp 225.000/m - Bidang 320cm"
+                      class="border border-stone-300 dark:border-stone-700 rounded-lg overflow-hidden h-11 sm:h-12 hover:scale-105 transition-transform cursor-pointer aspect-square" title="Silver">
+                <img src="./assets/Produk/CATELEYAA%202225k%20per%20meter,%20width%20320cm/6.%20Silver%20=%20Abu%20abu.jpg" alt="Silver" width="60" height="60" loading="lazy" decoding="async" class="w-full h-full object-cover pointer-events-none aspect-square" />
+              </button>
+
+              <button data-swatch-target="true" 
+                      data-swatch-series="cateleyaa" 
+                      data-swatch-img="./assets/Produk/CATELEYAA%202225k%20per%20meter,%20width%20320cm/7.%20Coklat.jpg" 
+                      data-swatch-name="Coklat"
+                      data-swatch-price="Rp 225.000/m - Bidang 320cm"
+                      class="border border-stone-300 dark:border-stone-700 rounded-lg overflow-hidden h-11 sm:h-12 hover:scale-105 transition-transform cursor-pointer aspect-square" title="Coklat">
+                <img src="./assets/Produk/CATELEYAA%202225k%20per%20meter,%20width%20320cm/7.%20Coklat.jpg" alt="Coklat" width="60" height="60" loading="lazy" decoding="async" class="w-full h-full object-cover pointer-events-none aspect-square" />
+              </button>
+
+              <button data-swatch-target="true" 
+                      data-swatch-series="cateleyaa" 
+                      data-swatch-img="./assets/Produk/CATELEYAA%202225k%20per%20meter,%20width%20320cm/8.%20Gold.jpg" 
+                      data-swatch-name="Gold"
+                      data-swatch-price="Rp 225.000/m - Bidang 320cm"
+                      class="border border-stone-300 dark:border-stone-700 rounded-lg overflow-hidden h-11 sm:h-12 hover:scale-105 transition-transform cursor-pointer aspect-square" title="Gold">
+                <img src="./assets/Produk/CATELEYAA%202225k%20per%20meter,%20width%20320cm/8.%20Gold.jpg" alt="Gold" width="60" height="60" loading="lazy" decoding="async" class="w-full h-full object-cover pointer-events-none aspect-square" />
+              </button>
+
+              <button data-swatch-target="true" 
+                      data-swatch-series="cateleyaa" 
+                      data-swatch-img="./assets/Produk/CATELEYAA%202225k%20per%20meter,%20width%20320cm/9.%20Aqua.jpg" 
+                      data-swatch-name="Aqua"
+                      data-swatch-price="Rp 225.000/m - Bidang 320cm"
+                      class="border border-stone-300 dark:border-stone-700 rounded-lg overflow-hidden h-11 sm:h-12 hover:scale-105 transition-transform cursor-pointer aspect-square" title="Aqua">
+                <img src="./assets/Produk/CATELEYAA%202225k%20per%20meter,%20width%20320cm/9.%20Aqua.jpg" alt="Aqua" width="60" height="60" loading="lazy" decoding="async" class="w-full h-full object-cover pointer-events-none aspect-square" />
+              </button>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Specs & WA Button -->
+        <div class="lg:col-span-6 space-y-4 sm:space-y-5">
+          <div>
+            <span class="text-xs font-bold text-gold-dark dark:text-gold uppercase tracking-wider">Blackout Premium</span>
+            <h3 class="font-heading font-bold text-2xl sm:text-3xl text-stone-900 dark:text-stone-100">
+              Seri CATELEYAA
+            </h3>
+            <div class="flex items-center gap-2 sm:gap-3 mt-1">
+              <span class="text-xl sm:text-2xl font-extrabold text-stone-900 dark:text-gold-light">Rp 225.000</span>
+              <span class="text-xs text-stone-500 font-semibold">/ meter lari (Bidang 320cm)</span>
+            </div>
+          </div>
+
+          <p class="text-stone-600 dark:text-stone-300 text-xs sm:text-sm leading-relaxed">
+            Kain blackout tebal dengan serat tenun halus dan bidang ekstra **320cm**. Sangat hemat pemakaian kain untuk jendela tinggi tanpa sambungan.
+          </p>
+
+          <ul class="space-y-2 text-xs text-stone-600 dark:text-stone-400">
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-gold shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Kedap cahaya matahari 100% & peredam panas</li>
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-gold shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Lebar Bidang 320cm (hemat biaya penjahitan)</li>
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-gold shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> 9 Pilihan warna swatch eksklusif</li>
+          </ul>
+
+          <div class="pt-2">
+            <a id="cateleyaa-wa-btn" 
+               href="https://wa.me/6281378643555?text=Halo%20Nisa%20Gorden,%20saya%20mau%20pesan/tanya%20Gorden%20Seri%20CATELEYAA%20(Rp%20225.000/m)." 
+               target="_blank" rel="noopener noreferrer"
+               class="w-full sm:w-auto px-6 py-3.5 rounded-xl btn-gold font-bold text-xs sm:text-sm inline-flex items-center justify-center gap-2 shadow-md">
+              <svg class="w-4 h-4 sm:w-5 sm:h-5 fill-current" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+              <span>Pesan Seri CATELEYAA via WA</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+
+      <!-- SERI MARCO (200k/m - Bidang 320cm) -->
+      <div class="bg-white dark:bg-velvet-midnight rounded-2xl border border-stone-200 dark:border-stone-800 p-4 sm:p-6 lg:p-8 shadow-sm grid lg:grid-cols-12 gap-6 sm:gap-8 items-center">
+        
+        <!-- Left: Image & Swatch Selector -->
+        <div class="lg:col-span-6 space-y-4">
+          <div class="relative rounded-xl overflow-hidden border border-stone-200 dark:border-stone-800 h-64 sm:h-80 bg-stone-950 aspect-[4/3]">
+            <img id="marco-main-img" 
+                 src="./assets/Produk/MARCO%20200k%20per%20meter,%20width%20320cm/1%23.jpg" 
+                 alt="Kain Seri MARCO" 
+                 width="500" height="375" 
+                 loading="lazy" decoding="async" 
+                 class="w-full h-full object-cover transition-opacity duration-200 aspect-[4/3]" />
+            
+            <div class="absolute top-3 left-3 bg-stone-900/90 text-gold-light border border-gold/30 px-2.5 py-1 rounded-full text-[11px] font-semibold backdrop-blur">
+              Bidang Ekstra 320cm
+            </div>
+
+            <div class="absolute bottom-3 left-3 right-3 bg-stone-900/85 backdrop-blur text-white px-3 py-2 rounded-lg text-xs flex justify-between items-center border border-white/10">
+              <span id="marco-color-label" class="font-semibold text-gold-light text-[11px] sm:text-xs">Seri MARCO — Varian 1#</span>
+              <span class="text-[10px] text-stone-400 hidden sm:inline">Klik warna di bawah</span>
+            </div>
+          </div>
+
+          <!-- Color Swatch Buttons -->
+          <div>
+            <span class="text-xs font-semibold text-stone-500 block mb-2">Pilih Swatch Warna (Foto Asli):</span>
+            <div class="grid grid-cols-5 sm:grid-cols-9 gap-1.5 sm:gap-2">
+              
+              <button data-swatch-target="true" 
+                      data-swatch-series="marco" 
+                      data-swatch-img="./assets/Produk/MARCO%20200k%20per%20meter,%20width%20320cm/1%23.jpg" 
+                      data-swatch-name="Varian 1#"
+                      data-swatch-price="Rp 200.000/m - Bidang 320cm"
+                      class="border-2 border-gold rounded-lg overflow-hidden h-11 sm:h-12 hover:scale-105 transition-transform cursor-pointer aspect-square" title="1#">
+                <img src="./assets/Produk/MARCO%20200k%20per%20meter,%20width%20320cm/1%23.jpg" alt="1#" width="60" height="60" loading="lazy" decoding="async" class="w-full h-full object-cover pointer-events-none aspect-square" />
+              </button>
+
+              <button data-swatch-target="true" 
+                      data-swatch-series="marco" 
+                      data-swatch-img="./assets/Produk/MARCO%20200k%20per%20meter,%20width%20320cm/2%23.jpg" 
+                      data-swatch-name="Varian 2#"
+                      data-swatch-price="Rp 200.000/m - Bidang 320cm"
+                      class="border border-stone-300 dark:border-stone-700 rounded-lg overflow-hidden h-11 sm:h-12 hover:scale-105 transition-transform cursor-pointer aspect-square" title="2#">
+                <img src="./assets/Produk/MARCO%20200k%20per%20meter,%20width%20320cm/2%23.jpg" alt="2#" width="60" height="60" loading="lazy" decoding="async" class="w-full h-full object-cover pointer-events-none aspect-square" />
+              </button>
+
+              <button data-swatch-target="true" 
+                      data-swatch-series="marco" 
+                      data-swatch-img="./assets/Produk/MARCO%20200k%20per%20meter,%20width%20320cm/3%23.jpg" 
+                      data-swatch-name="Varian 3#"
+                      data-swatch-price="Rp 200.000/m - Bidang 320cm"
+                      class="border border-stone-300 dark:border-stone-700 rounded-lg overflow-hidden h-11 sm:h-12 hover:scale-105 transition-transform cursor-pointer aspect-square" title="3#">
+                <img src="./assets/Produk/MARCO%20200k%20per%20meter,%20width%20320cm/3%23.jpg" alt="3#" width="60" height="60" loading="lazy" decoding="async" class="w-full h-full object-cover pointer-events-none aspect-square" />
+              </button>
+
+              <button data-swatch-target="true" 
+                      data-swatch-series="marco" 
+                      data-swatch-img="./assets/Produk/MARCO%20200k%20per%20meter,%20width%20320cm/5%23.jpg" 
+                      data-swatch-name="Varian 5#"
+                      data-swatch-price="Rp 200.000/m - Bidang 320cm"
+                      class="border border-stone-300 dark:border-stone-700 rounded-lg overflow-hidden h-11 sm:h-12 hover:scale-105 transition-transform cursor-pointer aspect-square" title="5#">
+                <img src="./assets/Produk/MARCO%20200k%20per%20meter,%20width%20320cm/5%23.jpg" alt="5#" width="60" height="60" loading="lazy" decoding="async" class="w-full h-full object-cover pointer-events-none aspect-square" />
+              </button>
+
+              <button data-swatch-target="true" 
+                      data-swatch-series="marco" 
+                      data-swatch-img="./assets/Produk/MARCO%20200k%20per%20meter,%20width%20320cm/6%23.jpg" 
+                      data-swatch-name="Varian 6#"
+                      data-swatch-price="Rp 200.000/m - Bidang 320cm"
+                      class="border border-stone-300 dark:border-stone-700 rounded-lg overflow-hidden h-11 sm:h-12 hover:scale-105 transition-transform cursor-pointer aspect-square" title="6#">
+                <img src="./assets/Produk/MARCO%20200k%20per%20meter,%20width%20320cm/6%23.jpg" alt="6#" width="60" height="60" loading="lazy" decoding="async" class="w-full h-full object-cover pointer-events-none aspect-square" />
+              </button>
+
+              <button data-swatch-target="true" 
+                      data-swatch-series="marco" 
+                      data-swatch-img="./assets/Produk/MARCO%20200k%20per%20meter,%20width%20320cm/7%23.jpg" 
+                      data-swatch-name="Varian 7#"
+                      data-swatch-price="Rp 200.000/m - Bidang 320cm"
+                      class="border border-stone-300 dark:border-stone-700 rounded-lg overflow-hidden h-11 sm:h-12 hover:scale-105 transition-transform cursor-pointer aspect-square" title="7#">
+                <img src="./assets/Produk/MARCO%20200k%20per%20meter,%20width%20320cm/7%23.jpg" alt="7#" width="60" height="60" loading="lazy" decoding="async" class="w-full h-full object-cover pointer-events-none aspect-square" />
+              </button>
+
+              <button data-swatch-target="true" 
+                      data-swatch-series="marco" 
+                      data-swatch-img="./assets/Produk/MARCO%20200k%20per%20meter,%20width%20320cm/8%23.jpg" 
+                      data-swatch-name="Varian 8#"
+                      data-swatch-price="Rp 200.000/m - Bidang 320cm"
+                      class="border border-stone-300 dark:border-stone-700 rounded-lg overflow-hidden h-11 sm:h-12 hover:scale-105 transition-transform cursor-pointer aspect-square" title="8#">
+                <img src="./assets/Produk/MARCO%20200k%20per%20meter,%20width%20320cm/8%23.jpg" alt="8#" width="60" height="60" loading="lazy" decoding="async" class="w-full h-full object-cover pointer-events-none aspect-square" />
+              </button>
+
+              <button data-swatch-target="true" 
+                      data-swatch-series="marco" 
+                      data-swatch-img="./assets/Produk/MARCO%20200k%20per%20meter,%20width%20320cm/9%23.jpg" 
+                      data-swatch-name="Varian 9#"
+                      data-swatch-price="Rp 200.000/m - Bidang 320cm"
+                      class="border border-stone-300 dark:border-stone-700 rounded-lg overflow-hidden h-11 sm:h-12 hover:scale-105 transition-transform cursor-pointer aspect-square" title="9#">
+                <img src="./assets/Produk/MARCO%20200k%20per%20meter,%20width%20320cm/9%23.jpg" alt="9#" width="60" height="60" loading="lazy" decoding="async" class="w-full h-full object-cover pointer-events-none aspect-square" />
+              </button>
+
+              <button data-swatch-target="true" 
+                      data-swatch-series="marco" 
+                      data-swatch-img="./assets/Produk/MARCO%20200k%20per%20meter,%20width%20320cm/10%23.jpg" 
+                      data-swatch-name="Varian 10#"
+                      data-swatch-price="Rp 200.000/m - Bidang 320cm"
+                      class="border border-stone-300 dark:border-stone-700 rounded-lg overflow-hidden h-11 sm:h-12 hover:scale-105 transition-transform cursor-pointer aspect-square" title="10#">
+                <img src="./assets/Produk/MARCO%20200k%20per%20meter,%20width%20320cm/10%23.jpg" alt="10#" width="60" height="60" loading="lazy" decoding="async" class="w-full h-full object-cover pointer-events-none aspect-square" />
+              </button>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Specs & WA Button -->
+        <div class="lg:col-span-6 space-y-4 sm:space-y-5">
+          <div>
+            <span class="text-xs font-bold text-gold-dark dark:text-gold uppercase tracking-wider">Blackout Minimalist Modern</span>
+            <h3 class="font-heading font-bold text-2xl sm:text-3xl text-stone-900 dark:text-stone-100">
+              Seri MARCO
+            </h3>
+            <div class="flex items-center gap-2 sm:gap-3 mt-1">
+              <span class="text-xl sm:text-2xl font-extrabold text-stone-900 dark:text-gold-light">Rp 200.000</span>
+              <span class="text-xs text-stone-500 font-semibold">/ meter lari (Bidang 320cm)</span>
+            </div>
+          </div>
+
+          <p class="text-stone-600 dark:text-stone-300 text-xs sm:text-sm leading-relaxed">
+            Kain gorden seri **MARCO** mengusung serat halus bertekstur modern dengan bidang ekstra **320cm**. Sangat tepat untuk konsep hunian minimalis kontemporer.
+          </p>
+
+          <ul class="space-y-2 text-xs text-stone-600 dark:text-stone-400">
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-gold shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Serat kain halus modern & tidak gampang berbulu</li>
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-gold shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Lebar Bidang 320cm (Pengerjaan tanpa sambungan)</li>
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-gold shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Pilihan warna netral elegan</li>
+          </ul>
+
+          <div class="pt-2">
+            <a id="marco-wa-btn" 
+               href="https://wa.me/6281378643555?text=Halo%20Nisa%20Gorden,%20saya%20mau%20pesan/tanya%20Gorden%20Seri%20MARCO%20(Rp%20200.000/m)." 
+               target="_blank" rel="noopener noreferrer"
+               class="w-full sm:w-auto px-6 py-3.5 rounded-xl btn-gold font-bold text-xs sm:text-sm inline-flex items-center justify-center gap-2 shadow-md">
+              <svg class="w-4 h-4 sm:w-5 sm:h-5 fill-current" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+              <span>Pesan Seri MARCO via WA</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ================= SECTION 2: GORDEN SIAP PASANG (READY STOCK) ================= -->
+  <section id="gorden-ready" class="py-12 sm:py-16 md:py-24 bg-white dark:bg-stone-900/50 border-t border-b border-stone-200 dark:border-stone-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-10 sm:space-y-12">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-xl mx-auto space-y-2">
+        <h2 class="font-heading font-bold text-2xl sm:text-3xl text-stone-900 dark:text-stone-100">
+          Gorden Siap Pasang (Ready Stock)
+        </h2>
+        <p class="text-stone-600 dark:text-stone-400 text-xs sm:text-sm">
+          Ukuran standar siap pakai dengan ring smokering rapi. Langsung bisa dipasang hari ini.
+        </p>
+      </div>
+
+      <!-- 3 Products Grid -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+        
+        <!-- Ready 1 -->
+        <div class="bg-linen-soft dark:bg-velvet-midnight rounded-2xl overflow-hidden border border-stone-200 dark:border-stone-800 flex flex-col justify-between p-4 sm:p-5 space-y-4">
+          <div class="space-y-3">
+            <div class="aspect-[4/3] rounded-xl overflow-hidden">
+              <img src="./assets/images/gorden_ready_1.jpg" 
+                   alt="Gorden Blackout Series A" 
+                   width="400" height="300" 
+                   loading="lazy" decoding="async" 
+                   class="w-full h-48 sm:h-56 object-cover aspect-[4/3]" />
+            </div>
+            <h3 class="font-heading font-bold text-lg sm:text-xl text-stone-900 dark:text-stone-100">
+              Blackout Series A
+            </h3>
+            <p class="text-xs text-stone-500">Ukuran: L 140cm x T 220cm | 12 Ring Gold Smokering</p>
+            <p class="text-xs text-stone-600 dark:text-stone-400">Bahan tebal blackout polos bermotif emboss halus, siap pasang.</p>
+          </div>
+
+          <div class="pt-3 border-t border-stone-200 dark:border-stone-800 flex items-center justify-between">
+            <span class="font-extrabold text-base sm:text-lg text-stone-900 dark:text-gold-light">Rp 145.000</span>
+            <a href="https://wa.me/6281378643555?text=Halo%20Nisa%20Gorden,%20saya%20mau%20pesan%20Gorden%20Blackout%20Series%20A%20Rp%20145.000" 
+               target="_blank" class="px-4 py-2 rounded-lg btn-gold text-xs font-bold flex items-center gap-1.5 shadow-sm">
+              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+              <span>Pesan WA</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Ready 2 -->
+        <div class="bg-linen-soft dark:bg-velvet-midnight rounded-2xl overflow-hidden border border-stone-200 dark:border-stone-800 flex flex-col justify-between p-4 sm:p-5 space-y-4">
+          <div class="space-y-3">
+            <div class="aspect-[4/3] rounded-xl overflow-hidden">
+              <img src="./assets/images/gorden_ready_2.jpg" 
+                   alt="Vitrase Sheer Linen" 
+                   width="400" height="300" 
+                   loading="lazy" decoding="async" 
+                   class="w-full h-48 sm:h-56 object-cover aspect-[4/3]" />
+            </div>
+            <h3 class="font-heading font-bold text-lg sm:text-xl text-stone-900 dark:text-stone-100">
+              Vitrase Sheer Linen
+            </h3>
+            <p class="text-xs text-stone-500">Ukuran: L 150cm x T 240cm | Model Plisket Minimalis</p>
+            <p class="text-xs text-stone-600 dark:text-stone-400">Gorden tipis transparan memberikan pencahayaan alami yang lembut.</p>
+          </div>
+
+          <div class="pt-3 border-t border-stone-200 dark:border-stone-800 flex items-center justify-between">
+            <span class="font-extrabold text-base sm:text-lg text-stone-900 dark:text-gold-light">Rp 115.000</span>
+            <a href="https://wa.me/6281378643555?text=Halo%20Nisa%20Gorden,%20saya%20mau%20pesan%20Vitrase%20Sheer%20Linen%20Rp%20115.000" 
+               target="_blank" class="px-4 py-2 rounded-lg btn-gold text-xs font-bold flex items-center gap-1.5 shadow-sm">
+              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+              <span>Pesan WA</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Ready 3 -->
+        <div class="bg-linen-soft dark:bg-velvet-midnight rounded-2xl overflow-hidden border border-stone-200 dark:border-stone-800 flex flex-col justify-between p-4 sm:p-5 space-y-4 sm:col-span-2 lg:col-span-1">
+          <div class="space-y-3">
+            <div class="aspect-[4/3] rounded-xl overflow-hidden">
+              <img src="./assets/images/gorden_ready_3.jpg" 
+                   alt="Royal Velvet Double Pleat" 
+                   width="400" height="300" 
+                   loading="lazy" decoding="async" 
+                   class="w-full h-48 sm:h-56 object-cover aspect-[4/3]" />
+            </div>
+            <h3 class="font-heading font-bold text-lg sm:text-xl text-stone-900 dark:text-stone-100">
+              Royal Velvet Double Pleat
+            </h3>
+            <p class="text-xs text-stone-500">Ukuran: L 140cm x T 250cm | Beludru Heavy Weight</p>
+            <p class="text-xs text-stone-600 dark:text-stone-400">Beludru tebal premium kedap suara & 100% kedap cahaya.</p>
+          </div>
+
+          <div class="pt-3 border-t border-stone-200 dark:border-stone-800 flex items-center justify-between">
+            <span class="font-extrabold text-base sm:text-lg text-stone-900 dark:text-gold-light">Rp 210.000</span>
+            <a href="https://wa.me/6281378643555?text=Halo%20Nisa%20Gorden,%20saya%20mau%20pesan%20Royal%20Velvet%20Rp%20210.000" 
+               target="_blank" class="px-4 py-2 rounded-lg btn-gold text-xs font-bold flex items-center gap-1.5 shadow-sm">
+              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+              <span>Pesan WA</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================= SECTION 3: REL & AKSESORIS ================= -->
+  <section id="aksesoris" class="py-12 sm:py-16 md:py-24">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-10 sm:space-y-12">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-xl mx-auto space-y-2">
+        <h2 class="font-heading font-bold text-2xl sm:text-3xl text-stone-900 dark:text-stone-100">
+          Rel & Aksesoris Pelengkap
+        </h2>
+        <p class="text-stone-600 dark:text-stone-400 text-xs sm:text-sm">
+          Rel besi ulir, tali tassel, & hook cantolan berkualitas tinggi.
+        </p>
+      </div>
+
+      <!-- 3 Columns -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <div class="bg-white dark:bg-velvet-midnight p-4 sm:p-5 rounded-2xl border border-stone-200 dark:border-stone-800 space-y-3">
+          <div class="aspect-[4/3] rounded-xl overflow-hidden">
+            <img src="./assets/images/rel_besi.jpg" 
+                 alt="Rel Besi Gorden" 
+                 width="400" height="300" 
+                 loading="lazy" decoding="async" 
+                 class="w-full h-40 sm:h-44 object-cover aspect-[4/3]" />
+          </div>
+          <h3 class="font-bold text-base sm:text-lg text-stone-900 dark:text-stone-100">Rel Besi & Track Alumunium</h3>
+          <p class="text-xs text-stone-500">Rel oval alumunium, besi ulir kristal, & track roller halus.</p>
+          <div class="pt-2 flex items-center justify-between text-xs">
+            <span class="font-bold text-gold-dark dark:text-gold-light">Mulai Rp 45.000/m</span>
+            <a href="https://wa.me/6281378643555?text=Halo%20Nisa%20Gorden,%20tanya%20rel%20besi." target="_blank" class="font-bold text-gold-dark dark:text-gold hover:underline">Chat WA &rarr;</a>
+          </div>
+        </div>
+
+        <div class="bg-white dark:bg-velvet-midnight p-4 sm:p-5 rounded-2xl border border-stone-200 dark:border-stone-800 space-y-3">
+          <div class="aspect-[4/3] rounded-xl overflow-hidden">
+            <img src="./assets/images/tali_gorden.jpg" 
+                 alt="Tali Tassel Gorden" 
+                 width="400" height="300" 
+                 loading="lazy" decoding="async" 
+                 class="w-full h-40 sm:h-44 object-cover aspect-[4/3]" />
+          </div>
+          <h3 class="font-bold text-base sm:text-lg text-stone-900 dark:text-stone-100">Tali Tassel Silk & Tieback</h3>
+          <p class="text-xs text-stone-500">Tali pengikat rumbai silk mewah & tieback magnetik minimalis.</p>
+          <div class="pt-2 flex items-center justify-between text-xs">
+            <span class="font-bold text-gold-dark dark:text-gold-light">Mulai Rp 35.000/pasang</span>
+            <a href="https://wa.me/6281378643555?text=Halo%20Nisa%20Gorden,%20tanya%20tali%20tassel." target="_blank" class="font-bold text-gold-dark dark:text-gold hover:underline">Chat WA &rarr;</a>
+          </div>
+        </div>
+
+        <div class="bg-white dark:bg-velvet-midnight p-4 sm:p-5 rounded-2xl border border-stone-200 dark:border-stone-800 space-y-3 sm:col-span-2 lg:col-span-1">
+          <div class="aspect-[4/3] rounded-xl overflow-hidden">
+            <img src="./assets/images/hook_gorden.jpg" 
+                 alt="Hook Gorden" 
+                 width="400" height="300" 
+                 loading="lazy" decoding="async" 
+                 class="w-full h-40 sm:h-44 object-cover aspect-[4/3]" />
+          </div>
+          <h3 class="font-bold text-base sm:text-lg text-stone-900 dark:text-stone-100">Hook & Wall Holdback</h3>
+          <p class="text-xs text-stone-500">Cantolan tembok kuningan antique & metallic holdback kokoh.</p>
+          <div class="pt-2 flex items-center justify-between text-xs">
+            <span class="font-bold text-gold-dark dark:text-gold-light">Mulai Rp 25.000/pasang</span>
+            <a href="https://wa.me/6281378643555?text=Halo%20Nisa%20Gorden,%20tanya%20hook%20gorden." target="_blank" class="font-bold text-gold-dark dark:text-gold hover:underline">Chat WA &rarr;</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================= SECTION 4: CARA PEMESANAN (3 STEPS) ================= -->
+  <section id="pemesanan" class="py-12 sm:py-16 md:py-20 bg-white dark:bg-stone-900/50 border-t border-b border-stone-200 dark:border-stone-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-8 sm:space-y-10">
+      
+      <div class="text-center max-w-xl mx-auto space-y-2">
+        <h2 class="font-heading font-bold text-2xl sm:text-3xl text-stone-900 dark:text-stone-100">
+          3 Langkah Pemesanan Simpel
+        </h2>
+        <p class="text-stone-600 dark:text-stone-400 text-xs sm:text-sm">
+          Kemudahan konsultasi dan pengukuran langsung dari rumah Anda.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        
+        <div class="bg-linen-soft dark:bg-velvet-midnight p-5 sm:p-6 rounded-2xl border border-stone-200 dark:border-stone-800 space-y-3">
+          <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-lg bg-gold text-stone-950 font-bold flex items-center justify-center text-xs sm:text-sm shadow-sm">
+            1
+          </div>
+          <h3 class="font-bold text-sm sm:text-base text-stone-900 dark:text-stone-100">Chat WhatsApp & Konsultasi</h3>
+          <p class="text-xs text-stone-600 dark:text-stone-400 leading-relaxed">
+            Kirimkan estimasi ukuran jendela atau foto ruangan Anda via WhatsApp. Kami akan membantu merekomendasikan pilihan kain & estimasi biaya.
+          </p>
+        </div>
+
+        <div class="bg-linen-soft dark:bg-velvet-midnight p-5 sm:p-6 rounded-2xl border border-stone-200 dark:border-stone-800 space-y-3">
+          <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-lg bg-gold text-stone-950 font-bold flex items-center justify-center text-xs sm:text-sm shadow-sm">
+            2
+          </div>
+          <h3 class="font-bold text-sm sm:text-base text-stone-900 dark:text-stone-100">Survey & Ukur Lokasi Gratis</h3>
+          <p class="text-xs text-stone-600 dark:text-stone-400 leading-relaxed">
+            Tim teknisi Nisa Gorden datang ke rumah/kantor Anda di area Pekanbaru untuk pengukuran akurat dan membawakan sampel kain asli.
+          </p>
+        </div>
+
+        <div class="bg-linen-soft dark:bg-velvet-midnight p-5 sm:p-6 rounded-2xl border border-stone-200 dark:border-stone-800 space-y-3">
+          <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-lg bg-emerald-deep text-emerald-sage font-bold flex items-center justify-center text-xs sm:text-sm shadow-sm">
+            3
+          </div>
+          <h3 class="font-bold text-sm sm:text-base text-stone-900 dark:text-stone-100">Penjahitan & Pemasangan Rapi</h3>
+          <p class="text-xs text-stone-600 dark:text-stone-400 leading-relaxed">
+            Gorden dijahit tailor berpengalaman dengan lipatan presisi, kemudian dipasang secara rapi dan bersih di lokasi Anda.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================= SECTION FAQ ACCORDION ================= -->
+  <section id="faq" class="py-12 sm:py-16 md:py-24">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 space-y-8">
+      
+      <div class="text-center max-w-xl mx-auto space-y-2">
+        <span class="text-xs font-bold text-gold-dark dark:text-gold uppercase tracking-wider">Informasi Penting</span>
+        <h2 class="font-heading font-bold text-2xl sm:text-3xl text-stone-900 dark:text-stone-100">
+          Pertanyaan Umum (FAQ)
+        </h2>
+        <p class="text-stone-600 dark:text-stone-400 text-xs sm:text-sm">
+          Jawaban ringkas seputar pemesanan, survei lokasi, dan pengerjaan gorden Nisa Gorden.
+        </p>
+      </div>
+
+      <div class="space-y-4">
+        
+        <!-- FAQ 1 -->
+        <div class="bg-white dark:bg-velvet-midnight rounded-2xl border border-stone-200 dark:border-stone-800 overflow-hidden shadow-sm">
+          <button data-accordion-trigger="faq-1" type="button" class="w-full p-4 sm:p-5 text-left font-bold text-sm sm:text-base text-stone-900 dark:text-stone-100 flex items-center justify-between gap-4">
+            <span>Apakah survei & pengukuran lokasi di Pekanbaru benar-benar gratis?</span>
+            <svg class="faq-icon w-5 h-5 text-gold shrink-0 transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div id="faq-1" data-accordion-content="true" class="hidden p-4 sm:p-5 pt-0 text-xs sm:text-sm text-stone-600 dark:text-stone-300 border-t border-stone-100 dark:border-stone-800/60 leading-relaxed">
+            Ya, 100% gratis tanpa biaya tersembunyi. Tim teknisi Nisa Gorden akan datang langsung ke rumah, kantor, atau proyek Anda di area Kota Pekanbaru & Riau untuk mengukur presisi jendela sekaligus membawakan buku sampel kain asli.
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="bg-white dark:bg-velvet-midnight rounded-2xl border border-stone-200 dark:border-stone-800 overflow-hidden shadow-sm">
+          <button data-accordion-trigger="faq-2" type="button" class="w-full p-4 sm:p-5 text-left font-bold text-sm sm:text-base text-stone-900 dark:text-stone-100 flex items-center justify-between gap-4">
+            <span>Berapa lama proses pembuatan / penjahitan gorden custom tempahan?</span>
+            <svg class="faq-icon w-5 h-5 text-gold shrink-0 transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div id="faq-2" data-accordion-content="true" class="hidden p-4 sm:p-5 pt-0 text-xs sm:text-sm text-stone-600 dark:text-stone-300 border-t border-stone-100 dark:border-stone-800/60 leading-relaxed">
+            Proses penjahitan gorden tempahan memakan waktu 2 hingga 5 hari kerja tergantung jumlah jendela. Penjahitan dilakukan oleh penjahit tailor berpengalaman kami dengan jaminan lipatan kedutan rapi dan dipres steril sebelum dipasang.
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="bg-white dark:bg-velvet-midnight rounded-2xl border border-stone-200 dark:border-stone-800 overflow-hidden shadow-sm">
+          <button data-accordion-trigger="faq-3" type="button" class="w-full p-4 sm:p-5 text-left font-bold text-sm sm:text-base text-stone-900 dark:text-stone-100 flex items-center justify-between gap-4">
+            <span>Apakah paket pembelian gorden sudah termasuk rel & jasa pemasangan?</span>
+            <svg class="faq-icon w-5 h-5 text-gold shrink-0 transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div id="faq-3" data-accordion-content="true" class="hidden p-4 sm:p-5 pt-0 text-xs sm:text-sm text-stone-600 dark:text-stone-300 border-t border-stone-100 dark:border-stone-800/60 leading-relaxed">
+            Kami menyediakan opsi pembelian fleksibel. Anda dapat memesan kain/gorden saja, atau paket lengkap siap huni termasuk rel besi/alumunium, tali tassel, hook, serta jasa pemasangan rapi bergaransi oleh teknisi kami.
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="bg-white dark:bg-velvet-midnight rounded-2xl border border-stone-200 dark:border-stone-800 overflow-hidden shadow-sm">
+          <button data-accordion-trigger="faq-4" type="button" class="w-full p-4 sm:p-5 text-left font-bold text-sm sm:text-base text-stone-900 dark:text-stone-100 flex items-center justify-between gap-4">
+            <span>Bagaimana jika saya ingin mengukur jendela secara mandiri sebelum berkonsultasi?</span>
+            <svg class="faq-icon w-5 h-5 text-gold shrink-0 transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div id="faq-4" data-accordion-content="true" class="hidden p-4 sm:p-5 pt-0 text-xs sm:text-sm text-stone-600 dark:text-stone-300 border-t border-stone-100 dark:border-stone-800/60 leading-relaxed">
+            Cukup ukur lebar kusen (kiri ke kanan) dan tinggi jendela (atas ke bawah) dalam satuan centimeter (cm). Kirimkan foto jendela beserta ukurannya ke WhatsApp kami, dan kami akan menghitungkan kebutuhan kain & estimasi biaya secara akurat.
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ================= SECTION 5: LOKASI & WA CONTACT ================= -->
+  <section id="lokasi" class="py-12 sm:py-16 md:py-24">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+      
+      <!-- Info Left -->
+      <div class="lg:col-span-6 space-y-5 sm:space-y-6">
+        <div class="space-y-2">
+          <span class="text-xs font-semibold text-gold-dark dark:text-gold uppercase tracking-wider">Showroom Resmi</span>
+          <h2 class="font-heading font-bold text-2xl sm:text-3xl text-stone-900 dark:text-stone-100">
+            Toko Nisa Gorden Pekanbaru
+          </h2>
+          <p class="text-stone-600 dark:text-stone-400 text-xs sm:text-sm">
+            Melayani masyarakat Pekanbaru sejak 2005 dari toko fisik kami di TPS Pasar Bawah. Silakan datang langsung atau hubungi via WhatsApp:
+          </p>
+        </div>
+
+        <div class="space-y-3 text-xs sm:text-sm">
+          <div class="p-3.5 sm:p-4 rounded-xl bg-white dark:bg-velvet-midnight border border-stone-200 dark:border-stone-800 space-y-1">
+            <p class="font-bold text-stone-900 dark:text-stone-100">Alamat Toko:</p>
+            <p class="text-xs text-stone-600 dark:text-stone-400">Jl. Saleh Abbas No.8, TPS Pasar Bawah, Kota Pekanbaru, Riau.</p>
+          </div>
+
+          <div class="p-3.5 sm:p-4 rounded-xl bg-white dark:bg-velvet-midnight border border-stone-200 dark:border-stone-800 space-y-2">
+            <p class="font-bold text-stone-900 dark:text-stone-100">Nomor WhatsApp & Telepon:</p>
+            <div class="flex flex-col sm:flex-row gap-2.5 sm:gap-3">
+              <a href="https://wa.me/6281378643555" target="_blank" class="px-4 py-2.5 rounded-lg btn-gold font-bold text-xs flex items-center justify-center gap-2 shadow-sm">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+                <span>0813-7864-3555 (Ibu Nisa)</span>
+              </a>
+
+              <a href="https://wa.me/628127601163" target="_blank" class="px-4 py-2.5 rounded-lg btn-gold-outline font-bold text-xs flex items-center justify-center gap-2">
+                <svg class="w-4 h-4 text-gold-dark dark:text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+                <span>0812-7601-163 (CS)</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="p-3.5 sm:p-4 rounded-xl bg-white dark:bg-velvet-midnight border border-stone-200 dark:border-stone-800 space-y-1">
+            <p class="font-bold text-stone-900 dark:text-stone-100">Jam Operasional Toko:</p>
+            <p class="text-xs text-stone-600 dark:text-stone-400">Senin – Sabtu: 08.00 – 18.00 WIB | Minggu: 09.00 – 16.00 WIB</p>
+          </div>
+        </div>
+
+        <div>
+          <a href="https://maps.google.com/?q=Nisa+Gorden+Jl.+Saleh+Abbas+No.8+Kota+Pekanbaru" target="_blank" class="inline-flex items-center gap-2 text-xs font-bold text-stone-900 dark:text-amber-400 underline hover:text-gold">
+            <svg class="w-4 h-4 text-gold-dark dark:text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Buka Petunjuk Google Maps Pasar Bawah &rarr;</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Map Right -->
+      <div class="lg:col-span-6">
+        <div class="rounded-2xl overflow-hidden border border-stone-200 dark:border-stone-800 shadow-md aspect-[4/3]">
+          <iframe 
+            title="Peta Lokasi Nisa Gorden Pekanbaru"
+            src="https://maps.google.com/maps?q=Nisa%20Gorden%20Jl.%20Saleh%20Abbas%20No.8%20Kota%20Pekanbaru&t=&z=17&ie=UTF8&iwloc=&output=embed" 
+            width="600" height="450"
+            class="w-full h-64 sm:h-80 lg:h-96 border-0 aspect-[4/3]" 
+            allowfullscreen="" 
+            loading="lazy">
+          </iframe>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ================= PROFESSIONAL MINIMALIST FOOTER ================= -->
+  <footer class="bg-velvet-obsidian text-stone-400 border-t border-stone-800/80 text-xs pt-12 sm:pt-16 pb-8">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-10 sm:space-y-12">
+      
+      <!-- Top Grid: 4 Columns -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10">
+        
+        <!-- Col 1: Brand Info (lg:col-span-4) -->
+        <div class="lg:col-span-4 space-y-4">
+          <a href="#" class="flex items-center gap-3">
+            <img src="./assets/images/Logo%20Nisa%20Gorden%201.png" alt="Logo Nisa Gorden Pekanbaru" width="36" height="36" loading="lazy" decoding="async" class="h-9 w-auto object-contain aspect-square" />
+            <div class="flex flex-col">
+              <span class="font-heading font-bold text-amber-400 text-lg leading-tight">NISA GORDEN</span>
+              <span class="text-[9px] uppercase tracking-wider text-gold-light font-medium">Pasar Bawah Pekanbaru</span>
+            </div>
+          </a>
+
+          <p class="text-stone-400 text-xs leading-relaxed max-w-sm">
+            Spesialis gorden minimalis & tempahan presisi di Pekanbaru sejak 2005. Pilihan kain blackout import bidang 320cm, layanan ukur gratis, dan garansi penjahitan rapi.
+          </p>
+
+          <div class="flex items-center gap-2 text-[11px] font-semibold text-gold-light">
+            <span class="w-2 h-2 rounded-full bg-gold"></span>
+            <span>20+ Tahun Melayani Pekanbaru & Riau</span>
+          </div>
+        </div>
+
+        <!-- Col 2: Quick Links (lg:col-span-2) -->
+        <div class="lg:col-span-2 space-y-3">
+          <h4 class="font-heading font-bold text-stone-100 text-sm tracking-wide">Navigasi</h4>
+          <ul class="space-y-2 text-xs">
+            <li><a href="#kain-custom" class="hover:text-gold transition-colors">Katalog Kain</a></li>
+            <li><a href="#gorden-ready" class="hover:text-gold transition-colors">Gorden Ready</a></li>
+            <li><a href="#aksesoris" class="hover:text-gold transition-colors">Aksesoris Rel</a></li>
+            <li><a href="#pemesanan" class="hover:text-gold transition-colors">Cara Pemesanan</a></li>
+            <li><a href="#faq" class="hover:text-gold transition-colors">Pertanyaan FAQ</a></li>
+            <li><a href="#lokasi" class="hover:text-gold transition-colors">Lokasi Toko</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Products & Services (lg:col-span-3) -->
+        <div class="lg:col-span-3 space-y-3">
+          <h4 class="font-heading font-bold text-stone-100 text-sm tracking-wide">Produk & Layanan</h4>
+          <ul class="space-y-2 text-xs">
+            <li><span class="text-stone-400">Gorden Blackout Seri CATELEYAA</span></li>
+            <li><span class="text-stone-400">Gorden Minimalis Seri MARCO</span></li>
+            <li><span class="text-stone-400">Gorden Ready Stock Smokering</span></li>
+            <li><span class="text-stone-400">Vitrase Sheer & Royal Velvet</span></li>
+            <li><span class="text-stone-400">Rel Besi Ulir & Track Alumunium</span></li>
+            <li><span class="text-stone-400">Survei & Pengukuran Gratis</span></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Store Contact & Hours (lg:col-span-3) -->
+        <div class="lg:col-span-3 space-y-3">
+          <h4 class="font-heading font-bold text-stone-100 text-sm tracking-wide">Toko Fisik & Kontak</h4>
+          <div class="space-y-2 text-xs leading-relaxed text-stone-400">
+            <p><strong class="text-stone-200">Alamat:</strong> Jl. Saleh Abbas No.8, TPS Pasar Bawah, Kota Pekanbaru, Riau.</p>
+            <p><strong class="text-stone-200">WhatsApp:</strong> <a href="https://wa.me/6281378643555" target="_blank" class="hover:text-gold underline">0813-7864-3555</a> (Ibu Nisa)</p>
+            <p><strong class="text-stone-200">CS Order:</strong> <a href="https://wa.me/628127601163" target="_blank" class="hover:text-gold underline">0812-7601-163</a></p>
+            <p><strong class="text-stone-200">Jam Toko:</strong> Sen – Sab (08.00 – 18.00 WIB)</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Copyright Bar -->
+      <div class="pt-8 border-t border-stone-800/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left text-[11px] text-stone-500">
+        <p>&copy; 2026 Nisa Gorden Pekanbaru. All rights reserved.</p>
+        <p class="text-stone-500">Pusat Tekstil & Gorden TPS Pasar Bawah Pekanbaru</p>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- ================= FLOATING WHATSAPP BADGE & BUTTON ================= -->
+  <div class="fixed bottom-5 right-5 z-50 flex flex-col items-end gap-2 pointer-events-none">
+    
+    <!-- Micro-copy Tooltip Badge -->
+    <div class="pointer-events-auto bg-white/95 dark:bg-velvet-midnight/95 border border-gold/40 shadow-lg px-3 py-1.5 rounded-xl text-stone-800 dark:text-stone-100 text-[11px] font-semibold flex items-center gap-2 animate-bounce">
+      <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+      <span>Online | Konsultasi Ukuran Gratis</span>
+    </div>
+
+    <!-- Floating WA Button (Glassmorphic Warm Luxury) -->
+    <a href="https://wa.me/6281378643555?text=Halo%20Nisa%20Gorden,%20saya%20mau%20konsultasi%20gorden." 
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Chat WhatsApp Nisa Gorden"
+       class="pointer-events-auto flex items-center gap-2.5 px-4 py-3 rounded-full btn-floating-wa font-semibold text-xs sm:text-sm">
+      <svg class="w-5 h-5 text-amber-400 fill-current" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+      <span class="hidden sm:inline">Chat WhatsApp</span>
+    </a>
+  </div>
+
+
+  <!-- ================= APPLICATION SCRIPT ================= -->
+  <script src="./dist/app.js"></script>
+</body>
+</html>

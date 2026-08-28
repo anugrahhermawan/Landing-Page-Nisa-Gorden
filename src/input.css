@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #FBF9F5;
+    color: #1C1917;
+  }
+  .dark body {
+    background-color: #0B0D12;
+    color: #F5F5F4;
+  }
+}
+
+@layer utilities {
+  /* Warm Luxury Primary CTA Button */
+  .btn-gold {
+    background: linear-gradient(135deg, #D4AF37 0%, #B89320 100%);
+    color: #0B0D12;
+    font-weight: 600;
+    transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .btn-gold:hover {
+    background: linear-gradient(135deg, #E2C048 0%, #C59B27 100%);
+    transform: translateY(-1px);
+    box-shadow: 0 0 25px rgba(212, 175, 55, 0.4);
+  }
+
+  /* Warm Luxury Secondary / Outline Button */
+  .btn-gold-outline {
+    border: 1px solid rgba(212, 175, 55, 0.45);
+    color: #1C1917;
+    background-color: transparent;
+    transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .dark .btn-gold-outline {
+    color: #F5F5F4;
+  }
+  .btn-gold-outline:hover {
+    background-color: rgba(212, 175, 55, 0.12);
+    border-color: #D4AF37;
+    transform: translateY(-1px);
+  }
+
+  /* Warm Luxury Glassmorphic Floating WA Button */
+  .btn-floating-wa {
+    background-color: rgba(15, 56, 44, 0.95); /* Imperial Emerald */
+    color: #F5F5F4;
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  }
+  .btn-floating-wa:hover {
+    background-color: #0F382C;
+    border-color: #D4AF37;
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 12px 35px rgba(212, 175, 55, 0.3);
+  }
+}
