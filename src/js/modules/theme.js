@@ -15,9 +15,8 @@ export class ThemeManager {
   init() {
     // Determine initial theme
     const savedTheme = localStorage.getItem(this.storageKey);
-    const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
 
-    if (savedTheme === 'dark' || (!savedTheme && systemPrefersDark)) {
+    if (savedTheme === 'dark') {
       this.setDark(true);
     } else {
       this.setDark(false);
