@@ -17,9 +17,9 @@ export class ThemeManager {
     const savedTheme = localStorage.getItem(this.storageKey);
 
     if (savedTheme === 'dark') {
-      this.setDark(true);
+      this.setDark(true, false);
     } else {
-      this.setDark(false);
+      this.setDark(false, false);
     }
 
     // Attach click listener
@@ -30,16 +30,16 @@ export class ThemeManager {
 
   toggle() {
     const isDark = this.html.classList.contains('dark');
-    this.setDark(!isDark);
+    this.setDark(!isDark, true);
   }
 
-  setDark(isDark) {
+  setDark(isDark, saveToStorage = true) {
     if (isDark) {
       this.html.classList.add('dark');
-      localStorage.setItem(this.storageKey, 'dark');
+      if (saveToStorage) localStorage.setItem(this.storageKey, 'dark');
     } else {
       this.html.classList.remove('dark');
-      localStorage.setItem(this.storageKey, 'light');
+      if (saveToStorage) localStorage.setItem(this.storageKey, 'light');
     }
   }
 }

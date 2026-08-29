@@ -13,9 +13,9 @@
     const storageKey = 'nisa_theme';
 
     const savedTheme = localStorage.getItem(storageKey);
-    const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
 
-    if (savedTheme === 'dark' || (!savedTheme && systemPrefersDark)) {
+    // Default to light theme for new users; only activate dark mode if explicitly saved
+    if (savedTheme === 'dark') {
       htmlElement.classList.add('dark');
     } else {
       htmlElement.classList.remove('dark');
